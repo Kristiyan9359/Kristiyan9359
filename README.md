@@ -141,14 +141,6 @@ Currently expanding my knowledge beyond application development into deployment,
 
 ---
 
-# 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Kristiyan9359/Kristiyan9359/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-</p>
-
----
-
 # 🎯 Current Focus
 
 - Deepening my knowledge of **C# and .NET**
