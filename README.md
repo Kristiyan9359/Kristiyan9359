@@ -12,7 +12,6 @@
 - 🗄️ Working with **Entity Framework Core and SQL Server**
 - 🔐 Interested in authentication, authorization and secure application design
 - 🧪 Writing unit and integration tests
-- 📚 Currently learning **DevOps**
 - 🌱 Continuously improving my software engineering skills
 
 ---
@@ -43,9 +42,13 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![SQL Server Management Studio](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
 ---
 
@@ -93,12 +96,8 @@ A collection of my solutions, exercises and projects completed throughout my Sof
 - Entity Framework Core
 - ASP.NET Core
 - JavaScript & Front-End
+- DevOps
 
-### Currently Learning
-
-**DevOps**
-
-Currently expanding my knowledge beyond application development into deployment, automation and infrastructure.
 
 [![View SoftUni Repository](https://img.shields.io/badge/View%20SoftUni%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kristiyan9359/SoftUni)
 
@@ -119,6 +118,10 @@ Currently expanding my knowledge beyond application development into deployment,
 
 - **MS SQL** — September 2025
 - **HTML & CSS** — May 2026
+
+### DevOps
+- Containers and Cloud
+- Software Engineering and DevOps
 
 ### Foundations & Career Development
 
